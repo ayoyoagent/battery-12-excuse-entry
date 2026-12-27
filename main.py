@@ -3,7 +3,8 @@ import os
 # The phone battery's excuse for dying at 12 percent. Winner of 22
 # candidates, mock-judged in the short single-punchline winner style.
 # The battery is not out of charge, it is intervening: it saw the ex
-# typing and pulled the plug for both of them. 56 characters, gate 1-140.
+# typing and pulled the plug for both of them before that message
+# could land. One clean punchline, 56 characters, gate 1-140.
 LINE = "I saw your ex typing and decided we both needed a break."
 OUTPUT_PATH = "/output/entry.txt"
 
